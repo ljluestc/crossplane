@@ -17,6 +17,9 @@ limitations under the License.
 // Package fix contains proposed fixes for Crossplane issues.
 // This file demonstrates the fix for issue #6878: managed resources
 // being deleted from Crossplane when provider connectivity is lost.
+//
+// THE ACTUAL FIX MUST BE IMPLEMENTED IN THE crossplane-runtime REPOSITORY
+// in the pkg/reconciler/managed package.
 package fix
 
 import (
